@@ -33,7 +33,7 @@ integration = [
     "jubilant>=1.15.0,<2",
     "pytest",
     "PyYAML",
-    "pymodbus>=3.16.2",
+    "pymodbus>=3.16.3",
 ]
 
 # Testing tools configuration
